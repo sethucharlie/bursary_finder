@@ -1,0 +1,96 @@
+@import '../styles/tokens.css';
+
+html {
+  scroll-behavior: smooth;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: var(--vk-bg);
+  color: var(--vk-text-primary);
+  font-family: var(--vk-font);
+}
+
+/* Typography */
+.vk-page-title {
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.5px;
+  color: var(--vk-text-primary);
+}
+
+.vk-card-title {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.2px;
+  color: var(--vk-text-primary);
+}
+
+.vk-meta {
+  font-size: 12px;
+  color: var(--vk-text-secondary);
+}
+
+.vk-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--vk-text-tertiary);
+}
+
+.vk-match {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--vk-green);
+}
+
+.vk-match-mid {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--vk-text-secondary);
+}
+
+.vk-match-low {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--vk-text-tertiary);
+}
+
+/* Buttons */
+.vk-btn {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 5px 12px;
+  border: 1px solid var(--vk-border);
+  border-radius: var(--vk-radius-ui);
+  background: transparent;
+  color: var(--vk-text-secondary);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.vk-btn:hover {
+  border-color: var(--vk-text-tertiary);
+  color: var(--vk-text-primary);
+}
+
+.vk-btn-primary {
+  background: var(--vk-green);
+  border-color: var(--vk-green);
+  color: #ffffff;
+}
+
+.vk-btn-primary:hover {
+  background: var(--vk-green-dark);
+  border-color: var(--vk-green-dark);
+}
+
+/* Search input placeholder */
+.vk-search-input::placeholder {
+  color: var(--vk-text-tertiary);
+}

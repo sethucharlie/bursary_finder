@@ -1,0 +1,40 @@
+:root {
+  /* Brand */
+  --vk-green: #1D9E75;
+  --vk-green-dark: #0F6E56;
+  --vk-green-light: #E2F5EE;
+  --vk-green-mid: #A8DFC9;
+  --vk-green-bright: #20A87A;
+  --vk-green-deep: #073D2F;
+
+  /* Semantic */
+  --vk-amber: #BA7517;
+  --vk-red: #B83030;
+  --vk-red-light: #E05555;
+
+  /* Light mode — warm neutrals */
+  --vk-bg: #FAFAF8;
+  --vk-surface: #FFFFFF;
+  --vk-surface-alt: #F0EFE9;
+  --vk-border: #E5E4DE;
+  --vk-text-primary: #1A1A17;
+  --vk-text-secondary: #6B6A66;
+  --vk-text-tertiary: #A8A8A3;
+
+  /* Radius */
+  --vk-radius-card: 8px;
+  --vk-radius-ui: 2px;
+
+  /* Typography */
+  --vk-font: var(--font-geist), system-ui, sans-serif;
+}
+
+[data-theme="dark"] {
+  --vk-bg: #111110;
+  --vk-surface: #1C1C19;
+  --vk-surface-alt: #2C2C28;
+  --vk-border: #2C2C28;
+  --vk-text-primary: #F0EFE9;
+  --vk-text-secondary: #6B6A66;
+  --vk-text-tertiary: #5A5A58;
+}
